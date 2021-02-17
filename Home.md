@@ -8,8 +8,6 @@ However, based on the armv7 architecture it's relatively easy to port other root
 
 # Description
 
-_Note: Patches are not yet into the repo, will be uploaded soon_
-
 This repository contains the minimal patches required to run RetroArch on the ASP. However, in order to run this you will need to have a rooted ASP console. 
 
 # How to compile?
