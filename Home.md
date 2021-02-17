@@ -14,7 +14,7 @@ This repository contains the minimal patches required to run RetroArch on the AS
 
 RetroArch can be compiled for arm with a crosscompiler toolchain. You have some options:
 * Ubuntu with arm-linux-gnueabihf- cross compile package
-* Off the self crosscompiler package (e.g. Linaro 4.9.4-2017.01)
+* Off the shelf crosscompiler package (e.g. Linaro 4.9.4-2017.01)
 * Build your own Buildroot (use a ~2015 based branch)
 
 In order to compile everythying you will need to:
