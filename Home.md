@@ -26,6 +26,13 @@ In order to compile everythying you will need to:
 
 _Coming soon_
 
+# Known issues
+
+* Currently the rgui menu does not work. The issue is due to the frame buffer initialization and we need to add an additional patch to solve that
+* Performance is limited due to the lack of OpenGL acceleration and no support for KMS/DRM directly. This means we cannot easily support libSDL2 and other libraries like EGL.
+* If you want to try mame cores, stay with mame2000 or 2003. Higher versions have performance issues. 
+* For some platforms, some cores are better than others. For example, NeoCD core has some performance issues while FBNeo with NeoCD subsystem runs much better
+
 # Useful Links:
 * Buildroot: https://buildroot.org
 * Linaro toolchain: https://www.linaro.org/downloads/
