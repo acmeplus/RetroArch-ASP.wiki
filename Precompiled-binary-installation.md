@@ -10,4 +10,4 @@ Notes:
 There are some libretro cores included in this package, but if you want to test other systems you can download them from libretro nightly build (armv7-neon-hf): [libretro nightly](https://buildbot.libretro.com/nightly/linux/armv7-neon-hf/latest/)
 
 * BIOS files:
-Some systems require dedicated bios files. Please read the libretro documentation for each core to determine which bios files you may need.
+Some systems require dedicated bios files. Please read the libretro documentation for each core to determine which bios files you may need ([see here](https://docs.libretro.com/library/pcsx_rearmed/))
