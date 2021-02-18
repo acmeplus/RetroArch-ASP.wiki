@@ -1,9 +1,10 @@
 # Installation
 
-1. Extract the binary release zip file (e.g. retroarch_asp_beta_20210217.zip) using your favorite unzip tool
-2. Put the contents of the extracted retroarch_asp_beta_20210217 folder into the root folder of your usb key (your usb key should have the retroarch and roms folders)
-3. Add your roms to the roms directory
-4. Enjoy
+1. Download the latest release from the [releases page](https://github.com/acmeplus/RetroArch-ASP/releases)
+2. Extract the binary release zip file (e.g. retroarch_asp_beta_20210217.zip) using your favorite unzip tool
+3. Put the contents of the extracted retroarch_asp_beta_20210217 folder into the root folder of your usb key (your usb key should have the retroarch and roms folders)
+4. Add your roms to the roms directory
+5. Enjoy
 
 # Running RetroArch on the ASP
 
