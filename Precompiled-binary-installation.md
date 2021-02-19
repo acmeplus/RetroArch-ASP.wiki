@@ -1,6 +1,8 @@
 # Installation
 
-1. Download the latest release from the [releases page](https://github.com/acmeplus/RetroArch-ASP/releases) (e.g. current release for the ASP is [RetroArch v1.9.0 beta1 for ASP](https://github.com/acmeplus/RetroArch-ASP/commit/d2d1d7a63900ead9741ce308f90a2bf9359bbcff))
+1. Download the latest release from the [releases page](https://github.com/acmeplus/RetroArch-ASP/releases):
+* Latest ASP release: https://github.com/acmeplus/RetroArch-ASP/releases/tag/v1.9.0-asp-beta1
+* Latest NGM release: https://github.com/acmeplus/RetroArch-ASP/releases/tag/v1.9.0-ngm-beta1
 2. Extract the binary release zip file (e.g. retroarch_asp_beta_20210217.zip) using your favorite unzip tool
 3. Put the contents of the extracted folder (retroarch_asp_beta_20210217) into the root folder of your usb key (your usb key should have the retroarch and roms folders)
 4. Add your roms to the roms directory
