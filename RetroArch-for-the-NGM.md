@@ -26,6 +26,8 @@ In order to compile everythying you will need to:
 
 Please read the [precompiled binary installation instructions](https://github.com/acmeplus/RetroArch-ASP/wiki/Precompiled-binary-installation)
 
+Latest NGM release: https://github.com/acmeplus/RetroArch-ASP/releases/tag/v1.9.0-ngm-beta1
+
 # Known issues
 
 * Audio can be routed to the headphones or the speakers but not dynamically yet. you need to update the retroarch_standalone.sh script to enable/disable headphone or speaker audio. If you want to enable headphone audio, comment out the following line on the retroarch_standalone.sh script:
