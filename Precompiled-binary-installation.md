@@ -2,7 +2,7 @@
 
 1. Download the latest release from the [releases page](https://github.com/acmeplus/RetroArch-ASP/releases) (e.g. current release for the ASP is [RetroArch v1.9.0 beta1 for ASP](https://github.com/acmeplus/RetroArch-ASP/commit/d2d1d7a63900ead9741ce308f90a2bf9359bbcff))
 2. Extract the binary release zip file (e.g. retroarch_asp_beta_20210217.zip) using your favorite unzip tool
-3. Put the contents of the extracted retroarch_asp_beta_20210217 folder into the root folder of your usb key (your usb key should have the retroarch and roms folders)
+3. Put the contents of the extracted folder (retroarch_asp_beta_20210217) into the root folder of your usb key (your usb key should have the retroarch and roms folders)
 4. Add your roms to the roms directory
 5. Enjoy
 
@@ -44,10 +44,42 @@ Finally, you have to make sure your game is listed in the dedicated local/Englis
 [GAME\]
 ```
 
-
 Notes:
-* Additional cores:
+* ASP Additional cores:
 There are some libretro cores included in this package, but if you want to test other systems you can download them from libretro nightly build (armv7-neon-hf): [libretro nightly](https://buildbot.libretro.com/nightly/linux/armv7-neon-hf/latest/)
 
+# Running RetroArch on the NGM
+
+After the installation is done retroarch binary will be located at [USB-DRIVE]/retroarch/bin/retroarch. However, in order to run it properly on the NGM you need to call the configuration, the retroarch Libretro core, and the actual rom you need. There are wrapper scripts for the most common cores in the same binary folder ([USB-DRIVE]/retroarch/bin), as well a generic retroarch_standalone.sh script that launches the retroarch frontend. From there, you can load any of the cores and load a rom, create playlists, etc. Read the [RetroArch RGUI Documentation](https://docs.libretro.com/guides/rgui/) for more details.
+
+To get RetroArch to launch, you need to have a rooted system with a dedicated USB installation. In your NGM USB system, locate the emuinfo.txt file and add an entry to launch retroarch:
+```
+retroarch
+/vendor2/retroarch/bin/retroarch_standalone.sh
+ngp
+/vendor2/retroarch/bin/ngp
+```
+
+Locate your rominfo.txt file, and add an entry for retroarch:
+```
+ID=retroarch
+EMU=retroarch
+PATH= --RETROARCH--
+```
+
+Locate your local/English/games.ini file and add an entry at the end:
+```
+[GAME]
+[ID]=40
+[TYPE]=5
+[NAME]=RETROARCH
+[DIR]=retroarch
+```
+
+Note: the [ID]=40 is an example, you have to increase the number from the last entry you have on your games.ini
+
+
+# General Notes:
+
 * BIOS files:
-Some systems require dedicated bios files. Please read the libretro documentation for each core to determine which bios files you may need ([see here](https://docs.libretro.com/library/pcsx_rearmed/))
+Some systems require dedicated bios files. Please read the libretro documentation for each core to determine which bios files you may need ([see here](https://docs.libretro.com/library/pcsx_rearmed/)). BIOS should be added to the [USB-DRIVE]/retroarch/bios folder.
