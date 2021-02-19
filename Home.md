@@ -24,7 +24,7 @@ In order to compile everythying you will need to:
 
 # Pre-Compiled versions
 
-* [RetroArch v1.9.0 beta1 for ASP](https://github.com/acmeplus/RetroArch-ASP/commit/d2d1d7a63900ead9741ce308f90a2bf9359bbcff)
+Please read the [precompiled binary installation instructions](https://github.com/acmeplus/RetroArch-ASP/wiki/Precompiled-binary-installation)
 
 # Known issues
 
