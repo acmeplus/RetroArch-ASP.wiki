@@ -78,8 +78,9 @@ Locate your local/English/games.ini file and add an entry at the end:
 [DIR]=retroarch
 ```
 
-Note: the [ID]=40 is an example, you have to increase the number from the last entry you have on your games.ini
-
+Notes: 
+* The [ID]=40 is an example, you have to increase the number from the last entry you have on your games.ini
+* You also need to add an image for both the LCD (png format, 94x78) and TV (png format, 282x242) previews under the images folder. Otherwise the system may not start after you make those changes to the games.ini file.
 
 # General Notes:
 
