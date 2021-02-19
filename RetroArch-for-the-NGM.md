@@ -8,7 +8,7 @@ The board has many similarities to the Dingoo A320, and therefore it's fairly ea
 
 # Description
 
-This repository contains the minimal patches required to run RetroArch on the NGM. However, in order to run this you will need to have a rooted ASP console. 
+This repository contains the minimal patches required to run RetroArch on the NGM. However, in order to run this you will need to have a rooted NGM console. 
 
 # How to compile?
 
