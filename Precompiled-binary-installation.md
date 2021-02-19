@@ -10,7 +10,7 @@
 
 After the installation is done retroarch binary will be located at [USB-DRIVE]/retroarch/bin/retroarch. However, in order to run it properly on the ASP you need to call the configuration, the retroarch Libretro core, and the actual rom you need.
 
-There are wrapper scripts for the most common cores in the same binary folder. So if you are using emuinfo.txt, you just need to add an entry to those scripts in the following form:
+There are wrapper scripts for the most common cores in the same binary folder. So if your USB system is using emuinfo.txt to launch emulators, you just need to add an entry to those scripts in the following form:
 ```
 ngp
 /mnt/hdisk/retroarch/bin/ngp
@@ -31,6 +31,17 @@ And to call a particular core and rom, you need to add a dedicated entry in romi
 ID=mygame
 EMU=neocd
 PATH=/mnt/hdisk/roms/neocd/myromfile
+```
+
+Finally, you have to make sure your game is listed in the dedicated local/English/games.ini like:
+```
+[GAME]
+[ID]=<42>
+[TIME]=< >
+[TYPE]=< >
+[NAME]=<  >
+[DIR]=<mygame>
+[GAME\]
 ```
 
 
