@@ -26,6 +26,8 @@ In order to compile everythying you will need to:
 
 Please read the [precompiled binary installation instructions](https://github.com/acmeplus/RetroArch-ASP/wiki/Precompiled-binary-installation)
 
+Latest ASP release: https://github.com/acmeplus/RetroArch-ASP/releases/tag/v1.9.0-asp-beta1
+
 # Known issues
 
 * Currently the rgui menu does not work. The issue is due to the frame buffer initialization and we need to add an additional patch to solve that
