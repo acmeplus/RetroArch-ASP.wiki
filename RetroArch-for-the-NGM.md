@@ -28,7 +28,12 @@ In order to compile everythying you will need to:
 
 # Known issues
 
-* Audio can be routed to the headphones or the speakers but not dynamically yet. you need to update the retroarch_standalone.sh script to enable/disable headphone or speaker audio.
+* Audio can be routed to the headphones or the speakers but not dynamically yet. you need to update the retroarch_standalone.sh script to enable/disable headphone or speaker audio. If you want to enable headphone audio, comment out the following line on the retroarch_standalone.sh script:
+```
+# Enable speaker audio (comment out for HP audio)
+#echo 1 > /sys/class/sound/sound/pa_enable
+```
+* Audio volume is controlled by the NGM launcher, and cannot be increased/lowered within a retroarch launched game. However, you can access the RetroArch menu (press SELECT + START) and change the volume via menu options.
 * Performance is limited due to the lack of OpenGL acceleration and no support for KMS/DRM directly. This means we cannot easily support libSDL2 and other libraries like EGL.
 * If you want to try mame cores, stay with mame2000 or 2003. Higher versions have performance issues. 
 * For some platforms, some cores are better than others. For example, NeoCD core has some performance issues while FBNeo with NeoCD subsystem runs much better
