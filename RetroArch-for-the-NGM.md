@@ -24,7 +24,7 @@ In order to compile everythying you will need to:
 
 # Pre-Compiled versions
 
-**_Coming soon_**
+Please read the [precompiled binary installation instructions](https://github.com/acmeplus/RetroArch-ASP/wiki/Precompiled-binary-installation)
 
 # Known issues
 
