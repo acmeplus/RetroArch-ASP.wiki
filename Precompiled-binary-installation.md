@@ -3,6 +3,7 @@
 1. Download the latest release from the [releases page](https://github.com/acmeplus/RetroArch-ASP/releases):
 * Latest ASP release: https://github.com/acmeplus/RetroArch-ASP/releases/tag/v1.9.0-asp-beta2
 * Latest NGM release: https://github.com/acmeplus/RetroArch-ASP/releases/tag/v1.9.0-ngm-beta1
+* Latest MVSX release: https://github.com/acmeplus/RetroArch-ASP/releases/tag/v1.9.0-mvsx-beta1
 2. Extract the binary release zip file (e.g. retroarch_asp_beta_20210217.zip) using your favorite unzip tool
 3. Put the contents of the extracted folder (retroarch_asp_beta_20210217) into the root folder of your usb key (your usb key should have the retroarch and roms folders)
 4. Add your roms to the roms directory
@@ -81,6 +82,15 @@ Locate your local/English/games.ini file and add an entry at the end:
 Notes: 
 * The [ID]=40 is an example, you have to increase the number from the last entry you have on your games.ini
 * You also need to add an image for both the LCD (png format, 94x78) and TV (png format, 282x242) previews under the images folder. Otherwise the system may not start after you make those changes to the games.ini file.
+
+# Running RetroArch on the MVSX
+
+The MVSX version of RetroArch is almost identical to the ASP version. However, there are two differences:
+* Audio is not routed via HDMI but via the internal speakers (HDMI_I2S_2)
+* The controls are different, so those need to be mapped with the help of an external controller
+
+## MVSX Known Issues:
+* I don't have a MVSX, so the current build does not have the correct controllers. If anyone updates those to match the two player joystick + buttons, please send those so the binary distribution is properly updated.
 
 # General Notes:
 
