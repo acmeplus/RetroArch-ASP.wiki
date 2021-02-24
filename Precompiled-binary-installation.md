@@ -3,7 +3,7 @@
 1. Download the latest release from the [releases page](https://github.com/acmeplus/RetroArch-ASP/releases):
 * Latest ASP release: https://github.com/acmeplus/RetroArch-ASP/releases/tag/v1.9.0-asp-beta2
 * Latest NGM release: https://github.com/acmeplus/RetroArch-ASP/releases/tag/v1.9.0-ngm-beta1
-* Latest MVSX release: https://github.com/acmeplus/RetroArch-ASP/releases/tag/v1.9.0-mvsx-beta1
+* Latest MVSX release: https://github.com/acmeplus/RetroArch-ASP/releases/tag/v1.9.0-mvsx-beta2
 2. Extract the binary release zip file (e.g. retroarch_asp_beta_20210217.zip) using your favorite unzip tool
 3. Put the contents of the extracted folder (retroarch_asp_beta_20210217) into the root folder of your usb key (your usb key should have the retroarch and roms folders)
 4. Add your roms to the roms directory
@@ -87,12 +87,12 @@ Notes:
 
 The MVSX version of RetroArch is almost identical to the ASP version. However, there are two differences:
 * Audio is not routed via HDMI but via the internal speakers (HDMI_I2S_2)
-* The controls are different, so those need to be mapped with the help of an external controller
+* The controls are different, so those need to be mapped from the retroarch menu
 
 To get RetroArch to launch on the MVSX, you need to have a rooted system with a dedicated USB installation.
 
 ## MVSX Known Issues:
-* I don't have a MVSX, so the current build does not have the correct controller mapping. If anyone updates those to match the two player joystick + buttons, please send those so the binary distribution is properly updated.
+* I don't have a MVSX, so the initial input mapping has not been tested, however you should be able to remap the controls from the retroarch menu
 * The RetroArch version for MVSX does not work via the internal menu. The current mechanism launches RetroArch before your selected menu. If you want to use your preferred menu, you should either use another USB key without retroarch, or quit retroarch from its menu, so the system will resume its normal boot sequence.
 
 # General Notes:
