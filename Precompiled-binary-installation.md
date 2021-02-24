@@ -92,7 +92,7 @@ The MVSX version of RetroArch is almost identical to the ASP version. However, t
 To get RetroArch to launch on the MVSX, you need to have a rooted system with a dedicated USB installation.
 
 ## MVSX Known Issues:
-* I don't have a MVSX, so the current build does not have the correct controllers. If anyone updates those to match the two player joystick + buttons, please send those so the binary distribution is properly updated.
+* I don't have a MVSX, so the current build does not have the correct controller mapping. If anyone updates those to match the two player joystick + buttons, please send those so the binary distribution is properly updated.
 * The RetroArch version for MVSX does not work via the internal menu. The current mechanism launches RetroArch before your selected menu. If you want to use your preferred menu, you should either use another USB key without retroarch, or quit retroarch from its menu, so the system will resume its normal boot sequence.
 
 # General Notes:
